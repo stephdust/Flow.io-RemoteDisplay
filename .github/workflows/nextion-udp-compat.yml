@@ -9,7 +9,7 @@ on:
       - 'scripts/tests/test_nextion_udp_menu_compat.py'
       - 'platformio.ini'
   push:
-    branches: [main, 'fix/nextion-udp-shared-menu-20261128']
+    branches: [main, 'fix/nextion-udp-shared-menu-20261128', 'experiment/remote-full-row-2s-reboot-20261128']
     paths:
       - '.github/workflows/nextion-udp-compat.yml'
       - 'src/Modules/HMIModule/Drivers/NextionDriver.cpp'
